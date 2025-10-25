@@ -1,0 +1,128 @@
+.app {
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+  padding: 1rem;
+  background: #f4f6f8;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+.new-task {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.new-task input[type="text"] {
+  flex-grow: 1;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.new-task select {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+
+.new-task button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.new-task button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.filters {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.filters button {
+  margin: 0 0.5rem;
+  border: 1px solid #007bff;
+  background: white;
+  color: #007bff;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+}
+
+.filters button:disabled {
+  color: #999;
+  border-color: #999;
+  cursor: not-allowed;
+}
+
+.task-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  border-left: 6px solid transparent;
+}
+
+.task.completed .task-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task input[type="checkbox"] {
+  transform: scale(1.2);
+}
+
+.task .task-text {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+}
+
+.task .task-text:focus {
+  outline: 2px solid #007bff;
+  border-radius: 4px;
+}
+
+.task button {
+  background: #dc3545;
+  border: none;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.priority-low {
+  border-left-color: #6c757d; /* Gray */
+}
+
+.priority-medium {
+  border-left-color: #ffc107; /* Amber */
+}
+
+.priority-high {
+  border-left-color: #dc3545; /* Red */
+}
